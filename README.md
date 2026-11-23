@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f87171,100:5eead4&height=170&section=header&text=Seid%20Cubro&fontSize=54&fontColor=05070f&fontAlignY=36" width="100%" alt="Seid Cubro" />
 
-<a href="https://seidcubro.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=640&lines=Cloud+and+infrastructure;AWS+%C2%B7+Kubernetes+%C2%B7+Linux+%C2%B7+Python;Built+and+run+priorline.io+solo;Open+to+remote+cloud+roles%2C+January+2027" alt="Cloud and infrastructure. AWS, Kubernetes, Linux, Python." /></a>
+<a href="https://seidcubro.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=5EEAD4&center=true&vCenter=true&width=640&lines=Cloud+and+infrastructure;AWS+%C2%B7+Kubernetes+%C2%B7+Linux+%C2%B7+Python;Built+and+run+priorline.io+solo" alt="Cloud and infrastructure. AWS, Kubernetes, Linux, Python." /></a>
 
 <br />
 
@@ -15,7 +15,7 @@
 
 <br />
 
-Cloud Computing (B.S.) at Wilkes University, December 2026, with minors in Computer Science and Data Science. IT Coordinator at Evercor Facility Management, supporting 40–50 employees across 7 locations. Looking for remote cloud and infrastructure roles starting January 2027.
+I build and run production systems on AWS, Kubernetes and Linux. IT Coordinator at Evercor Facility Management, and finishing a B.S. in Cloud Computing at Wilkes University (December 2026) with minors in Computer Science and Data Science.
 
 <br />
 
@@ -57,9 +57,9 @@ flowchart LR
 ![Caddy](https://img.shields.io/badge/Caddy-05070f?style=flat-square&logo=caddy&logoColor=5eead4)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-05070f?style=flat-square&logo=githubactions&logoColor=5eead4)
 
-### [IoT Telemetry Platform on AWS EKS](https://github.com/seidcubro/cs361-iot-cloud-telemetry-platform)
+### [IoT Telemetry Platform](https://github.com/seidcubro/cs361-iot-cloud-telemetry-platform)
 
-Event-driven sensor pipeline. I was the cloud, infrastructure, and security lead on a two-person team.
+Event-driven sensor pipeline on AWS. I was the cloud, infrastructure, and security lead on a two-person team.
 
 ```mermaid
 flowchart LR
@@ -71,30 +71,20 @@ flowchart LR
     F --> G[UI]
 ```
 
-- Three containerized Python services, images in ECR, deployed to Amazon EKS
+- Three containerized Python services running on Kubernetes (EKS)
 - SQS separates ingestion from storage; ingestion requires an API key; alerts fire on thresholds
 - Validated on a local kind cluster with Horizontal Pod Autoscaling, then load-tested with k6 up to 150 concurrent virtual users
 
-![Amazon EKS](https://img.shields.io/badge/Amazon_EKS-05070f?style=flat-square&logo=amazoneks&logoColor=f87171)
+![AWS](https://img.shields.io/badge/AWS-05070f?style=flat-square&logo=amazonwebservices&logoColor=f87171)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-05070f?style=flat-square&logo=kubernetes&logoColor=f87171)
 ![SQS](https://img.shields.io/badge/Amazon_SQS-05070f?style=flat-square&logo=amazonsqs&logoColor=f87171)
 ![DynamoDB](https://img.shields.io/badge/DynamoDB-05070f?style=flat-square&logo=amazondynamodb&logoColor=f87171)
 ![Docker](https://img.shields.io/badge/Docker-05070f?style=flat-square&logo=docker&logoColor=f87171)
 ![k6](https://img.shields.io/badge/k6-05070f?style=flat-square&logo=k6&logoColor=f87171)
 
-### [Garage Environmental Monitor](https://github.com/seidcubro/Seid-Cubro-Garage-Environmental-Monitoring-System)
+## Work
 
-Arduino + DHT11 → Python → MQTT over TLS (HiveMQ Cloud) → MongoDB Atlas → Tableau.
-
-<br />
-
-## Work: Evercor Facility Management
-
-- Manage IT infrastructure and security for 40–50 employees across 7 locations
-- Run virtualized infrastructure on Proxmox, including a PostgreSQL environment with automated ingestion and BI dashboards
-- Built Python and REST API integrations that connect business systems, reconcile financial data, and generate scheduled reports
-- Carried out network upgrades and a subnet migration
-- Handle endpoint protection, patching, encryption, provisioning, and access control across Windows and iOS
+IT Coordinator at Evercor Facility Management. I manage the company's IT infrastructure and security, run its virtualized servers and databases, and build the Python automations that connect its business systems.
 
 <br />
 
@@ -109,9 +99,9 @@ Arduino + DHT11 → Python → MQTT over TLS (HiveMQ Cloud) → MongoDB Atlas �
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,linux,python,postgres,fastapi,dynamodb,mongodb&theme=dark" alt="AWS, Kubernetes, Docker, Linux, Python, PostgreSQL, FastAPI, DynamoDB, MongoDB" />
+<img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,linux,python,postgres,fastapi,dynamodb&theme=dark" alt="AWS, Kubernetes, Docker, Linux, Python, PostgreSQL, FastAPI, DynamoDB" />
 
-<img src="https://skillicons.dev/icons?i=githubactions,bash,powershell,ts,react,vite,tailwind,vercel,git&theme=dark" alt="GitHub Actions, Bash, PowerShell, TypeScript, React, Vite, Tailwind, Vercel, Git" />
+<img src="https://skillicons.dev/icons?i=githubactions,bash,powershell,ts,react,vite,tailwind,vercel&theme=dark" alt="GitHub Actions, Bash, PowerShell, TypeScript, React, Vite, Tailwind, Vercel" />
 
 </div>
 
@@ -129,3 +119,4 @@ Arduino + DHT11 → Python → MQTT over TLS (HiveMQ Cloud) → MongoDB Atlas �
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5eead4,100:f87171&height=90&section=footer" width="100%" alt="" />
 
 </div>
+
