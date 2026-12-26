@@ -15,7 +15,7 @@
 
 <br />
 
-I build and run production systems on AWS, Kubernetes and Linux. IT Coordinator at Evercor Facility Management, and finishing a B.S. in Cloud Computing at Wilkes University (December 2026) with minors in Computer Science and Data Science.
+I build and run production systems on AWS, Kubernetes and Linux. IT Coordinator at Evercor Facility Management, with a B.S. in Cloud Computing from Wilkes University (December 2026) and minors in Computer Science and Data Science.
 
 <br />
 
@@ -45,7 +45,7 @@ flowchart LR
 
 - Five systemd timers on a Linux server handle ingestion, feature builds, weekly retraining, grading, and a data-freshness audit that fails the run on stale inputs
 - Server sized from measured memory: peak ingest cut from 4.2 GB to 3.6 GB, with swap so the daily job can't be killed for running out of memory
-- Models chosen by walk-forward cross-validation; 12,000+ predictions graded against real market prices
+- Models chosen by walk-forward cross-validation; 15,000+ predictions graded against real market prices
 
 ![Python](https://img.shields.io/badge/Python-05070f?style=flat-square&logo=python&logoColor=5eead4)
 ![FastAPI](https://img.shields.io/badge/FastAPI-05070f?style=flat-square&logo=fastapi&logoColor=5eead4)
@@ -57,7 +57,7 @@ flowchart LR
 ![Caddy](https://img.shields.io/badge/Caddy-05070f?style=flat-square&logo=caddy&logoColor=5eead4)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-05070f?style=flat-square&logo=githubactions&logoColor=5eead4)
 
-### [IoT Telemetry Platform](https://github.com/seidcubro/cs361-iot-cloud-telemetry-platform)
+### [IoT Telemetry Platform](https://github.com/seidcubro/iot-cloud-telemetry-platform)
 
 Event-driven sensor pipeline on AWS. I was the cloud, infrastructure, and security lead on a two-person team.
 
@@ -82,16 +82,20 @@ flowchart LR
 ![Docker](https://img.shields.io/badge/Docker-05070f?style=flat-square&logo=docker&logoColor=f87171)
 ![k6](https://img.shields.io/badge/k6-05070f?style=flat-square&logo=k6&logoColor=f87171)
 
+### RF Signal Classification
+
+Senior capstone with RADX and G2CPU, completed December 2026. I was the cloud infrastructure lead on a three-person team. Our classifier ran live in RADX's real-time signal analyzer at AOC.
+
+- Encrypted, versioned S3 data lake with least-privilege IAM, MFA and CloudTrail logging
+- Python CLI for resumable, checksummed transfers that traces any model back to its raw data
+- Serverless license API (API Gateway, Lambda, DynamoDB) and a Windows installer that builds the model for the client's GPU
+
+![AWS](https://img.shields.io/badge/AWS-05070f?style=flat-square&logo=amazonwebservices&logoColor=5eead4)
+![Python](https://img.shields.io/badge/Python-05070f?style=flat-square&logo=python&logoColor=5eead4)
+
 ## Work
 
 IT Coordinator at Evercor Facility Management. I manage the company's IT infrastructure and security, run its virtualized servers and databases, and build the Python automations that connect its business systems.
-
-<br />
-
-## Current
-
-- **Senior capstone, RF signal classification:** cloud infrastructure lead on a three-person team with industry stakeholders. I'm designing versioned S3 storage for large datasets, choosing EC2 compute for training, and planning least-privilege IAM and secure lab-to-cloud connectivity.
-- **PriorLine:** in season, retraining weekly.
 
 <br />
 
@@ -119,4 +123,5 @@ IT Coordinator at Evercor Facility Management. I manage the company's IT infrast
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5eead4,100:f87171&height=90&section=footer" width="100%" alt="" />
 
 </div>
+
 
